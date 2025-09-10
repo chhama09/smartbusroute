@@ -1,0 +1,42 @@
+{
+  "branding": "MARGDARSHI - YOUR OWN GUIDE",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "dashboard": "Dashboard",
+    "help": "Help Center",
+    "privacy": "Privacy",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "home": {
+    "title": "Smart Transit Punjab",
+    "subtitle": "Real-time public transport tracking across Punjab",
+    "getStarted": "Get Started",
+    "crowdEstimation": "AI Crowd Estimation",
+    "availableSeats": "Available Seats",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "searchPlaceholder": "Search routes and stops..."
+  },
+  "auth": {
+    "username": "Username/Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "email": "Email",
+    "forgotPassword": "Forgot Password?",
+    "loginButton": "Login",
+    "signupButton": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "stations": {
+    "ludhiana": "Ludhiana Bus Station",
+    "amritsar": "Amritsar Bus Station",
+    "jalandhar": "Jalandhar Bus Station",
+    "patiala": "Patiala Bus Station",
+    "bathinda": "Bathinda Bus Station"
+  }
+}

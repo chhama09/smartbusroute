@@ -1,0 +1,42 @@
+{
+  "branding": "ਮਾਰਗਦਰਸ਼ੀ - ਤੁਹਾਡਾ ਆਪਣਾ ਗਾਈਡ",
+  "nav": {
+    "home": "ਘਰ",
+    "about": "ਬਾਰੇ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "help": "ਸਹਾਇਤਾ ਕੇਂਦਰ",
+    "privacy": "ਗੋਪਨੀਯਤਾ",
+    "login": "ਲੌਗਇਨ",
+    "signup": "ਸਾਈਨ ਅੱਪ"
+  },
+  "home": {
+    "title": "ਸਮਾਰਟ ਟਰਾਂਜ਼ਿਟ ਪੰਜਾਬ",
+    "subtitle": "ਪੰਜਾਬ ਭਰ ਵਿੱਚ ਰੀਅਲ-ਟਾਈਮ ਪਬਲਿਕ ਟਰਾਂਸਪੋਰਟ ਟਰੈਕਿੰਗ",
+    "getStarted": "ਸ਼ੁਰੂ ਕਰੋ",
+    "crowdEstimation": "AI ਭੀੜ ਅਨੁਮਾਨ",
+    "availableSeats": "ਉਪਲਬਧ ਸੀਟਾਂ",
+    "high": "ਉੱਚ",
+    "medium": "ਮੱਧਮ",
+    "low": "ਘੱਟ",
+    "searchPlaceholder": "ਰੂਟਸ ਅਤੇ ਸਟਾਪਸ ਖੋਜੋ..."
+  },
+  "auth": {
+    "username": "ਯੂਜ਼ਰਨੇਮ/ਈਮੇਲ",
+    "password": "ਪਾਸਵਰਡ",
+    "confirmPassword": "ਪਾਸਵਰਡ ਪੁਸ਼ਟੀ ਕਰੋ",
+    "name": "ਪੂਰਾ ਨਾਮ",
+    "email": "ਈਮੇਲ",
+    "forgotPassword": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?",
+    "loginButton": "ਲੌਗਇਨ",
+    "signupButton": "ਸਾਈਨ ਅੱਪ",
+    "noAccount": "ਕੋਈ ਖਾਤਾ ਨਹੀਂ ਹੈ?",
+    "hasAccount": "ਪਹਿਲਾਂ ਤੋਂ ਖਾਤਾ ਹੈ?"
+  },
+  "stations": {
+    "ludhiana": "ਲੁਧਿਆਣਾ ਬੱਸ ਸਟੇਸ਼ਨ",
+    "amritsar": "ਅੰਮ੍ਰਿਤਸਰ ਬੱਸ ਸਟੇਸ਼ਨ",
+    "jalandhar": "ਜਲੰਧਰ ਬੱਸ ਸਟੇਸ਼ਨ",
+    "patiala": "ਪਟਿਆਲਾ ਬੱਸ ਸਟੇਸ਼ਨ",
+    "bathinda": "ਬਠਿੰਡਾ ਬੱਸ ਸਟੇਸ਼ਨ"
+  }
+}
